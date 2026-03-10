@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+  min-height: 100vh;
+  color: #e2e8f0;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Severity badges */
+.sev-high { @apply bg-red-500/20 text-red-400 border border-red-500/50; }
+.sev-medium { @apply bg-amber-500/20 text-amber-400 border border-amber-500/50; }
+.sev-low { @apply bg-yellow-500/20 text-yellow-400 border border-yellow-500/50; }
